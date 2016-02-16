@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+This wiki will be for technical solution.
